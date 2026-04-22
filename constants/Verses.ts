@@ -1,0 +1,22 @@
+export const CURATED_VERSES = [
+  { text: '"Verily, in the remembrance of Allah do hearts find rest."', source: "Surah Ar-Ra'd 13:28" },
+  { text: '"So verily, with hardship, there is relief."', source: "Surah Ash-Sharh 94:5" },
+  { text: '"And He found you lost and guided you."', source: "Surah Ad-Duha 93:7" },
+  { text: '"My mercy encompasses all things."', source: "Surah Al-A'raf 7:156" },
+  { text: '"Allah does not burden a soul beyond that it can bear."', source: "Surah Al-Baqarah 2:286" },
+  { text: '"Call upon Me; I will respond to you."', source: "Surah Ghafir 40:60" },
+  { text: '"And He is with you wherever you are."', source: "Surah Al-Hadid 57:4" },
+  { text: '"If you are grateful, I will surely increase you [in favor]."', source: "Surah Ibrahim 14:7" },
+  { text: '"So remember Me; I will remember you."', source: "Surah Al-Baqarah 2:152" },
+  { text: '"Indeed, Allah is with the patient."', source: "Surah Al-Baqarah 2:153" },
+  { text: '"And whoever relies upon Allah - then He is sufficient for him."', source: "Surah At-Talaq 65:3" },
+  { text: '"Do not lose hope, nor be sad."', source: "Surah Ali 'Imran 3:139" },
+  { text: '"He knows what is in every heart."', source: "Surah Al-Mulk 67:13" },
+  { text: '"Indeed, my Lord is near and responsive."', source: "Surah Hud 11:61" },
+  { text: '"And We have created you in pairs."', source: "Surah An-Naba 78:8" },
+  { text: '"Our Lord, forgive me and my parents and the believers the Day the account is established."', source: "Surah Ibrahim 14:41" },
+  { text: '"And whatever you have of favor - it is from Allah."', source: "Surah An-Nahl 16:53" },
+  { text: '"Guide us to the straight path."', source: "Surah Al-Fatihah 1:6" },
+  { text: '"Indeed, the help of Allah is near."', source: "Surah Al-Baqarah 2:214" },
+  { text: '"And He is the Forgiving, the Affectionate."', source: "Surah Al-Buruj 85:14" }
+];
